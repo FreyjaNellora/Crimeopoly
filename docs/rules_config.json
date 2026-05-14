@@ -1,0 +1,62 @@
+{
+  "game": {
+    "name": "Crimeopolly",
+    "version": "0.1.0",
+    "min_players": 2,
+    "max_players": 6,
+    "age_rating": "18+",
+    "estimated_playtime_minutes": [90, 180]
+  },
+  "economy": {
+    "starting_cash": 1500,
+    "go_bonus": 200,
+    "lockup_bail": 50,
+    "max_turns_in_lockup": 3,
+    "free_parking_jackpot": false,
+    "currency_name": "Dirty Cash",
+    "currency_symbol": "$"
+  },
+  "board": {
+    "total_spaces": 40,
+    "spaces_per_side": 10
+  },
+  "dice": {
+    "movement": { "type": "d6", "count": 2, "doubles_extra_turn": true, "doubles_to_lockup": 3 },
+    "saving_throw": { "type": "d20", "count": 1 },
+    "raid": { "type": "d12", "count": 1 },
+    "percentile": { "type": "d100", "count": 1 }
+  },
+  "properties": {
+    "max_safehouses": 4,
+    "max_cartel_hq": 1,
+    "must_build_evenly": true,
+    "mortgage_rate": 0.5,
+    "unmortgage_interest": 0.10,
+    "turf_rent_multiplier": 2
+  },
+  "stash": {
+    "enabled": true,
+    "max_amount": null,
+    "raid_vulnerability_percent": 25
+  },
+  "items": {
+    "max_inventory_slots": 6,
+    "max_uses_per_turn": 2,
+    "use_windows": ["pre_roll", "post_resolution"],
+    "rarity_weights": {
+      "common": 60,
+      "uncommon": 25,
+      "rare": 12,
+      "ultra_rare": 3
+    }
+  },
+  "sandwich": {
+    "enabled": true,
+    "protection_money_percent": 15,
+    "min_surrounding_properties": 2
+  },
+  "crew_roles": {
+    "enabled": true,
+    "choose_at_start": true
+  }
+}
